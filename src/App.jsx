@@ -5,7 +5,7 @@ import Header from './components/Header'
 import Section from './components/Section'
 import Card from './components/Card'
 import Footer from './components/Footer'
-import AddToCard from './components/Addtocard'
+import AddToCard from "./components/AddTocard";
 import Cash from './components/Cash'
 import { BeatLoader } from "react-spinners";
 
