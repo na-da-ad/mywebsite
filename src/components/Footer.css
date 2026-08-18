@@ -1,0 +1,18 @@
+.footer {
+  background: #1E3A5F;
+  color: white;
+
+ 
+height: 80px;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+
+
+
+}
+
+.footer p{
+
+  text-align: center;
+}
