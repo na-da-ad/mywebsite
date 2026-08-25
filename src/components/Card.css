@@ -1,0 +1,181 @@
+/* ========== GLOBAL ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fbff;
+}
+
+/* ========== HEADER SPACING FIX ========== */
+body {
+  padding-top: 80px;
+}
+
+/* ========== PRODUCTS GRID ========== */
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 40px;
+}
+
+/* ========== CARD ========== */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+  padding-bottom: 15px;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+}
+
+/* ========== IMAGE ========== */
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* ========== TITLE ========== */
+.card h3 {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  color: #1E3A5F;
+}
+
+/* ========== CATEGORY ========== */
+.card p {
+  color: #888;
+  font-size: 0.9rem;
+}
+
+/* ========== PRICE ========== */
+.card span {
+  display: block;
+  margin-top: 8px;
+  font-weight: bold;
+  color: #FF6F91;
+}
+
+/* ========== BUTTON ========== */
+.add-btn {
+  margin-top: 12px;
+  background: #1E3A5F;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 85%;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #FFAFCC;
+  color: #1E3A5F;
+}
+
+/* ========== QTY ========== */
+.qty {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.qty button {
+  width: 30px;
+  height: 30px;
+  border: none;
+  background: #eee;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.qty span {
+  font-weight: bold;
+}
+
+/* ========== HEART ========== */
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ========== DARK MODE ========== */
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+body.dark .header {
+  background: #1e1e1e;
+}
+
+body.dark .card {
+  background: #1f1f1f;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+body.dark .card h3 {
+  color: #fff;
+}
+
+body.dark .card p {
+  color: #bbb;
+}
+
+body.dark .card span {
+  color: #ff8fab;
+}
+
+body.dark .add-btn {
+  background: #333;
+  color: #fff;
+}
+
+body.dark .add-btn:hover {
+  background: #ffafcc;
+  color: #1e1e1e;
+}
+
+/* ========== RESPONSIVE ========== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .products-container {
+    grid-template-columns: repeat(3, 1fr);
+    padding: 25px;
+  }
+}
+
+/* Small tablet / large phone */
+@media (max-width: 768px) {
+  .products-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .products-container {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
+}
